@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Мадлен · Ателье: пошив, ремонт и перекрой одежды</title>
+<meta name="description" content="Шьём по меркам, перекраиваем и ремонтируем вещи из ткани, меха и кожи. Горького, 69, без выходных.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Перекрой шуб и пошив одежды в Калининграде">
+<meta property="og:description" content="Шьём по меркам, перекраиваем и ремонтируем вещи из ткани, меха и кожи. Горького, 69, без выходных.">
+<meta property="og:image" content="assets/shuba.webp">
+<link rel="preload" as="image" href="assets/shuba.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%239a3128%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root { --c-canvas: #efece5; --c-surface: #faf8f3; --c-ink: #24262b; --c-ink-soft: #5f6167; --c-accent: #9a3128; --c-accent-ink: #fbf3ee; --c-accent-deep: #9a3128; --f-display: "IBM Plex Serif", "Georgia", "Times New Roman", serif; --f-text: "Onest", "Segoe UI", system-ui, sans-serif; --h1k: 1; }
+</style>
+<link rel="stylesheet" href="style-prod.css">
+<style data-fz152>
+  .consent-note { margin: 12px 0 0; font-size: 1rem; line-height: 1.45; color: var(--c-ink-soft); }
+  .consent-note a, .s-foot a { color: var(--c-ink); text-underline-offset: .2em; }
+  .consent-note a { display: inline-block; padding: .6em 0; margin: -.6em 0; font-weight: 500; }
+  .s-foot a { display: inline-flex; align-items: center; min-height: 44px; }
+  .cookie { position: fixed; z-index: 60; left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px)); max-width: 40rem; margin-inline: auto 0;
+    display: flex; align-items: center; gap: 16px; padding: 14px 18px;
+    background: var(--c-surface); border: 1px solid var(--hair); border-radius: 14px; box-shadow: 0 12px 32px rgb(0 0 0 / .35);
+    font-size: 1rem; line-height: 1.45; color: var(--c-ink-soft); }
+  .cookie[hidden] { display: none; }
+  .cookie p { margin: 0; }
+  .cookie a { color: var(--c-ink); text-underline-offset: .2em; display: inline-block; padding: .6em 0; margin: -.6em 0; }
+  .cookie button { flex: none; min-height: 44px; padding: 0 1.4em; border: 0; border-radius: 999px; cursor: pointer; font: inherit; font-weight: 600;
+    background: var(--c-accent); color: var(--c-accent-ink); }
+  /* телефон и планшет: фото работы видно целиком над заголовком, а не тусклым фоном под текстом */
+  @media (max-width: 960px) {
+    .s-hero__bg { display: none; }
+    .s-hero__text { display: flex; flex-direction: column; }
+    .s-hero__photo { display: block; order: -1; margin: 0 0 22px; }
+    .s-hero__photo img { aspect-ratio: 4 / 3; object-position: 50% 40%; }
+  }
+  /* телефон боком: низкий экран, фото полосой, чтобы заголовок был виден сразу */
+  @media (orientation: landscape) and (max-height: 520px) { .s-hero__photo img { aspect-ratio: auto; height: 30svh; } }
+  /* читаемость (CLAUDE.md): текст не меньше 16 px, верхние метки не меньше 14 px, нажимаемое не меньше 44 px */
+  .s-chip, .s-btn, .s-dock .s-btn { min-height: 44px; }
+  .s-reviews__all, .s-contacts dd a, .s-foot a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (max-width: 960px) {
+    .s-chip span, .s-chip b, .s-bubble p, .s-steps__item p, .s-incl li, .s-promises p, .s-note, .s-rating, .s-reviews__who, .s-reviews__count,
+    .s-reviews__all, .s-board__name em, .s-board__price small, .s-photos figcaption, .s-contacts dt, .s-foot, .s-foot p, .s-foot a,
+    .consent-note, .consent-note a, .s-faq p, .s-btn, .s-dock .s-btn { font-size: 1rem; }
+    .s-board__price small { display: block; }
+    .s-eyebrow, .s-widget legend, .s-board__title, .s-bubble__label, .s-steps__n, .s-bar__brand { font-size: .875rem; }
+    .s-bar .s-btn--sm { font-size: .875rem; min-height: 44px; padding: 0 .9em; }
+  }
+  /* и на компьютере тоже: текст не меньше 16 px, метки не меньше 14 px, нажимаемое не меньше 44 px */
+  .s-rating, .s-chip span, .s-chip b, .s-bubble p, .s-btn, .s-send__note, .s-board__name em, .s-board__price small, .s-note, .s-steps__item p, .s-photos figcaption, figure figcaption,
+  .s-reviews__count, .s-reviews__all, .s-reviews__who, .s-foot, .s-foot p, .s-foot a, .s-bar__tel, .consent-note, .consent-note a, .s-reviews li p, .s-promises p { font-size: max(1rem, 1em); }
+  .s-eyebrow, .s-widget legend, .s-bubble__label, .s-board__title, .s-steps__n, .s-contacts dt, .s-bar .s-btn--sm { font-size: max(.875rem, 1em); }
+  .s-bar__tel { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (max-width: 640px) { .s-bar__tel { display: none; } }
+  .consent-note a, .cookie a { padding: .75em 0; margin: -.75em 0; }
+  @media (max-width: 640px) {
+    .cookie { gap: 12px; padding: 10px 12px 10px 14px; margin-inline: 0; bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+  }
+</style>
+<meta name="robots" content="noindex">
+<style id="madlen">
+.s-hero__photo img, img[src*="shuba"], img[src*="palto"] { object-fit: contain !important; object-position: 50% 50% !important; background: #fff; }
+.s-hero__bg { display: none !important; }
+img[src*="poshiv"] { object-position: 50% 0 !important; }
+@media (orientation: landscape) and (max-height: 520px) { .s-hero__photo img { height: 62svh !important; } }
+</style>
+</head>
+<body class="s-prod" id="top" data-wa="" data-tg="+79062392424" data-max="">
+<header class="s-bar" data-s-bar>
+  <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Мадлен</a>
+  <div class="s-bar__right">
+    <a class="s-bar__tel" href="tel:+79062392424">+7 (906) 239-24-24</a>
+    <a class="s-btn s-btn--sm" href="#widget">Узнать стоимость</a>
+  </div>
+</header>
+<main>
+  <section class="s-hero">
+    <div class="s-hero__text">
+      <p class="s-eyebrow">Ателье · ткань, мех и кожа</p>
+      <h1>Перекрой шуб и пошив одежды в Калининграде</h1>
+      <p class="s-lead">Шьём по меркам, перекраиваем и ремонтируем вещи из ткани, меха и кожи. Горького, 69, без выходных.</p>
+      <ul class="s-ticks"><li>Мех, кожа и ткань</li><li>Пошив по меркам</li><li>Работаем без выходных</li></ul>
+      <p class="s-rating"><b>4,8</b> на Яндекс.Картах · 32 отзыва</p>
+      <figure class="s-hero__photo"><img class="" src="assets/shuba.webp" alt="Норковая шуба до и после перекроя в ателье Мадлен" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-calc data-base="0" data-min="0" data-min-note="минимальный заказ" data-per="{}" data-message="Здравствуйте! Хочу узнать стоимость: {выбор}. Пришлю фото вещи." onsubmit="return false">
+      <h2 class="s-widget__title">Примерная стоимость</h2>
+      <fieldset><legend>Что нужно</legend><div class="s-chips s-chips--col"><label class="s-chip s-chip--row"><input type="radio" name="work" value="0" data-label="Ремонт меха или кожи" data-price="800" checked><span>Ремонт меха или кожи</span><b>800 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="1" data-label="Ремонт одежды" data-price="1000"><span>Ремонт одежды</span><b>1 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="2" data-label="Частичный перекрой меха и кожи" data-price="20000"><span>Частичный перекрой меха и кожи</span><b>20 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="3" data-label="Полный перекрой шубы" data-price="40000"><span>Полный перекрой шубы</span><b>40 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="4" data-label="Платье из хлопка" data-price="12000"><span>Платье из хлопка</span><b>12 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="5" data-label="Женский брючный костюм" data-price="25000"><span>Женский брючный костюм</span><b>25 000 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="work" value="6" data-label="Мужской костюм" data-price="35000"><span>Мужской костюм</span><b>35 000 ₽</b></label></div></fieldset>
+      <p class="s-total"><span>Предварительно, от</span><b data-s-total>–</b></p>
+      <div class="s-bubble" aria-live="polite"><span class="s-bubble__label">Ваше сообщение</span><p data-s-bubble></p></div>
+      <div class="s-send">
+        <a class="s-btn s-btn--wide" data-s-msg="telegram" href="#">Отправить в Telegram</a>
+      </div>
+      <p class="consent-note">Нажимая кнопку записи и отправляя сообщение, вы соглашаетесь с <a href="policy.html">политикой обработки данных</a>.</p>
+      <p class="s-send__note" data-s-copied hidden>Текст скопирован – вставьте его в чат.</p>
+      
+    </form></div>
+    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/shuba.webp" alt="Норковая шуба до и после перекроя в ателье Мадлен" decoding="async" fetchpriority="high"></figure>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>С чем приходят</h2></header>
+    <div class="s-incl">
+      <div><h3>Входит</h3><ul><li>Переделать шубу или дублёнку</li><li>Сшить костюм или платье по меркам</li><li>Отремонтировать кожу и мех</li><li>Изменить пальто: длину, застёжку, воротник</li><li>Подшить брюки, заменить молнию</li></ul></div>
+      <div><h3>Отдельно, если нужно</h3><ul><li>Ткань при пошиве – отдельно</li><li>Есть итальянские ткани, кожа и мех</li><li>Выбрать фасон и ткань поможем</li></ul></div>
+    </div>
+  </section>
+
+  <section class="s-section s-reveal" id="prices">
+    <header class="s-section__head"><h2>Сколько стоит</h2><p>Цены «от»: точная стоимость зависит от модели и сложности.</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Перекрой меха и кожи</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Шуба, полный перекрой<em>21 день</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 40 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Дублёнка с изменением фасона</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 40 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Одежда из кожи<em>21 день</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 30 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Частичный перекрой меха и кожи</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 20 000 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Пошив по меркам, без ткани</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Мужской костюм<em>21 день</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 35 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Женский брючный костюм<em>21 день</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 25 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Свадебное или вечернее платье<em>21 день</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 20 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Платье из шифона</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 15 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Платье из хлопка</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 12 000 ₽</span></li>
+      </ul>
+    </div>
+<div class="s-board__group">
+      <h3 class="s-board__title">Ремонт</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Одежда из меха и кожи<em>1 день</em></span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Ремонт одежды</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">от 1 000 ₽</span></li>
+      </ul>
+    </div></div>
+    <p class="s-note">Стоимость пошива указана без ткани. Окончательную цену мастер назовёт, когда увидит вещь.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Как проходит заказ</h2></header>
+    <ol class="s-steps">
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Фото вещи</h3><p>Присылаете фото и пишете, что хотите изменить.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Визит в ателье</h3><p>Мастер смотрит вещь, снимает мерки и называет стоимость.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Фасон и ткань</h3><p>Помогаем выбрать, какой будет вещь.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">04</span><h3>Готовая вещь</h3><p>Примеряете и забираете на Горького, 69.</p></li>
+    </ol>
+  </section>
+
+  <section class="s-photos s-reveal" aria-label="Фото"><figure><img class="" src="assets/meh.webp" alt="Мастер работает с мехом" loading="lazy" decoding="async"><figcaption>Работа с мехом</figcaption></figure><figure><img class="" src="assets/palto.webp" alt="Пальто до и после переделки" loading="lazy" decoding="async"><figcaption>Переделка пальто</figcaption></figure><figure><img class="" src="assets/poshiv.webp" alt="Оранжевое пальто на манекене" loading="lazy" decoding="async"><figcaption>Пальто на заказ</figcaption></figure></section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Что умеем</h2></header>
+    <ul class="s-promises">
+      <li><h3>Мех и кожа</h3><p>Перекрой и ремонт шуб, дублёнок и кожаных вещей.</p></li>
+      <li><h3>Пошив по меркам</h3><p>Костюмы, платья, пальто, свадебные и вечерние наряды.</p></li>
+      <li><h3>Ткани на месте</h3><p>Итальянские ткани, кожа и мех в наличии.</p></li>
+      <li><h3>Дистанционный пошив</h3><p>Если приехать неудобно, обсудите заказ по телефону.</p></li>
+    </ul>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">4,8</span><span class="s-reviews__stars" style="--r: 4.8" aria-label="рейтинг 4,8 из 5"></span><span class="s-reviews__count">32 отзыва</span><a class="s-reviews__all" href="https://yandex.ru/maps/org/madlen/1089454152/" target="_blank" rel="noopener">Читать все отзывы на Яндекс.Картах</a></p></header>
+    <ul class="s-reviews">
+      <li><blockquote>«Обращалась, чтобы немного переделать норковую шубу: подшить, убрать карманы, заменить воротник и внести некоторые изменения в фасон. Результат превзошёл все мои ожидания!»</blockquote><p class="s-reviews__who">Елена Ш. · 22 ноября</p></li>
+      <li><blockquote>«Сшили костюм в точном соответствии с моими хотелками😍 Очень приятная, теплая атмосфера, на каждую примерку ехала как на праздник))»</blockquote><p class="s-reviews__who">Анастасия Марчук · 27 марта 2024</p></li>
+      <li><blockquote>«Отличное ателье. Выполнили заказ на отлично. Сделали всё качественно и быстро.»</blockquote><p class="s-reviews__who">Светлана Константиновна · 2 февраля 2025</p></li>
+    </ul>
+    <p class="s-note">Отзывы с карточки на Яндекс.Картах, без правок.</p>
+  </section>
+
+  <section class="s-section s-reveal">
+    <header class="s-section__head"><h2>Частые вопросы</h2></header>
+    <div class="s-faq"><details><summary>Можно узнать цену заранее?</summary><p>Пришлите фото вещи и пару слов о том, что нужно. Точную стоимость мастер называет после осмотра.</p></details><details><summary>Когда вы работаете?</summary><p>Пн–сб с 9 до 20, вс с 9 до 19.</p></details><details><summary>Где вы находитесь?</summary><p>Калининград, ул. Горького, 69, 2 этаж.</p></details><details><summary>Ткань входит в цену пошива?</summary><p>Нет, стоимость индивидуального пошива указана без ткани.</p></details></div>
+  </section>
+
+  <section class="s-section s-final s-reveal" id="contacts">
+    <header class="s-section__head"><h2>Пришлите фото вещи – обсудим, что из неё сделать</h2></header>
+    <div class="s-contacts">
+      <dl>
+        <div><dt>Адрес</dt><dd>ул. Горького, 69, 2 этаж, Калининград</dd></div>
+        <div><dt>Часы</dt><dd>пн–сб 09:00–20:00, вс 09:00–19:00</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+79062392424">+7 (906) 239-24-24</a></dd></div>
+      </dl>
+      <div class="s-contacts__actions">
+        <a class="s-btn" href="#widget">Узнать стоимость</a>
+        
+        <a class="s-btn s-btn--ghost" data-s-msg="telegram" href="#">Telegram</a>
+      </div>
+      <p class="consent-note">Нажимая кнопку записи и отправляя сообщение, вы соглашаетесь с <a href="policy.html">политикой обработки данных</a>.</p>
+    </div>
+  </section>
+</main>
+<footer class="s-foot"><p>Мадлен · Калининград</p><p>Пошив, ремонт и перекрой одежды из ткани, меха и кожи</p><p><a href="policy.html">Политика обработки персональных данных</a></p></footer>
+<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Узнать стоимость</a><a class="s-btn s-btn--ghost" href="tel:+79062392424">Позвонить</a></nav>
+<div class="cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p>Сайт использует файлы cookie, чтобы работать удобнее. Продолжая, вы соглашаетесь с этим. Подробнее в <a href="policy.html">политике</a>.</p>
+  <button type="button" data-cookie-ok>Понятно</button>
+</div>
+<script src="style.js" defer></script>
+<script>
+  // Уведомление о cookie: показываем, пока человек не нажал «Понятно».
+  (function () {
+    var box = document.getElementById("cookie"), key = "cookie-ok";
+    try { if (localStorage.getItem(key)) return; } catch (e) {}
+    box.hidden = false;
+    box.querySelector("[data-cookie-ok]").addEventListener("click", function () {
+      box.hidden = true; try { localStorage.setItem(key, "1"); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>
